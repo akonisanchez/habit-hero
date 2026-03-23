@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.python-version
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# SQLite
+*.db
+*.sqlite3
+
+# Flask
+instance/
+
+# Node
+node_modules/
+dist/
+client/dist/
+
+# Editor files
+.vscode/
+.idea/
+
+# Cache / test
+.coverage
+pytest_cache/
+.cache/
